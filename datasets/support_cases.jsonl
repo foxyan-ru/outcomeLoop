@@ -1,0 +1,100 @@
+{"input": "I want a refund for order 1000", "customer_ref": "cus_0000", "expected_intent": "refund_request"}
+{"input": "My payment failed but the money was deducted", "customer_ref": "cus_0001", "expected_intent": "failed_payment"}
+{"input": "Duplicate charge on my card for order 1002", "customer_ref": "cus_0002", "expected_intent": "duplicate_payment"}
+{"input": "Can you recommend a laptop for programming under $1000", "customer_ref": "cus_0003", "expected_intent": "product_recommendation"}
+{"input": "I was charged twice for my subscription", "customer_ref": "cus_0004", "expected_intent": "duplicate_payment"}
+{"input": "I was charged twice for my subscription", "customer_ref": "cus_0005", "expected_intent": "duplicate_payment"}
+{"input": "How do I change my shipping address", "customer_ref": "cus_0006", "expected_intent": "general"}
+{"input": "Payment failed at checkout, money deducted from my account", "customer_ref": "cus_0007", "expected_intent": "failed_payment"}
+{"input": "I was charged twice for my subscription", "customer_ref": "cus_0008", "expected_intent": "duplicate_payment"}
+{"input": "I want a refund for order 1009", "customer_ref": "cus_0009", "expected_intent": "refund_request"}
+{"input": "Payment failed at checkout, money deducted from my account", "customer_ref": "cus_0010", "expected_intent": "failed_payment"}
+{"input": "I was charged twice for my subscription", "customer_ref": "cus_0011", "expected_intent": "duplicate_payment"}
+{"input": "Payment failed at checkout, money deducted from my account", "customer_ref": "cus_0012", "expected_intent": "failed_payment"}
+{"input": "My payment failed but the money was deducted", "customer_ref": "cus_0013", "expected_intent": "failed_payment"}
+{"input": "I was charged twice for my subscription", "customer_ref": "cus_0014", "expected_intent": "duplicate_payment"}
+{"input": "I was charged twice for my subscription", "customer_ref": "cus_0015", "expected_intent": "duplicate_payment"}
+{"input": "Duplicate charge on my card for order 1016", "customer_ref": "cus_0016", "expected_intent": "duplicate_payment"}
+{"input": "Duplicate charge on my card for order 1017", "customer_ref": "cus_0017", "expected_intent": "duplicate_payment"}
+{"input": "I was charged twice for my subscription", "customer_ref": "cus_0018", "expected_intent": "duplicate_payment"}
+{"input": "My payment failed but the money was deducted", "customer_ref": "cus_0019", "expected_intent": "failed_payment"}
+{"input": "I was charged twice for my subscription", "customer_ref": "cus_0020", "expected_intent": "duplicate_payment"}
+{"input": "Payment failed at checkout, money deducted from my account", "customer_ref": "cus_0021", "expected_intent": "failed_payment"}
+{"input": "Duplicate charge on my card for order 1022", "customer_ref": "cus_0022", "expected_intent": "duplicate_payment"}
+{"input": "I was charged twice for my subscription", "customer_ref": "cus_0023", "expected_intent": "duplicate_payment"}
+{"input": "How do I change my shipping address", "customer_ref": "cus_0024", "expected_intent": "general"}
+{"input": "Payment failed at checkout, money deducted from my account", "customer_ref": "cus_0025", "expected_intent": "failed_payment"}
+{"input": "I was charged twice for my subscription", "customer_ref": "cus_0026", "expected_intent": "duplicate_payment"}
+{"input": "My payment failed but the money was deducted", "customer_ref": "cus_0027", "expected_intent": "failed_payment"}
+{"input": "Can you recommend a laptop for programming under $1000", "customer_ref": "cus_0028", "expected_intent": "product_recommendation"}
+{"input": "Can you recommend a laptop for programming under $1000", "customer_ref": "cus_0029", "expected_intent": "product_recommendation"}
+{"input": "Payment failed at checkout, money deducted from my account", "customer_ref": "cus_0030", "expected_intent": "failed_payment"}
+{"input": "I was charged twice for my subscription", "customer_ref": "cus_0031", "expected_intent": "duplicate_payment"}
+{"input": "Payment failed at checkout, money deducted from my account", "customer_ref": "cus_0032", "expected_intent": "failed_payment"}
+{"input": "Payment failed at checkout, money deducted from my account", "customer_ref": "cus_0033", "expected_intent": "failed_payment"}
+{"input": "Duplicate charge on my card for order 1034", "customer_ref": "cus_0034", "expected_intent": "duplicate_payment"}
+{"input": "I was charged twice for my subscription", "customer_ref": "cus_0035", "expected_intent": "duplicate_payment"}
+{"input": "My payment failed but the money was deducted", "customer_ref": "cus_0036", "expected_intent": "failed_payment"}
+{"input": "I was charged twice for my subscription", "customer_ref": "cus_0037", "expected_intent": "duplicate_payment"}
+{"input": "Payment failed at checkout, money deducted from my account", "customer_ref": "cus_0038", "expected_intent": "failed_payment"}
+{"input": "How do I change my shipping address", "customer_ref": "cus_0039", "expected_intent": "general"}
+{"input": "My payment failed but the money was deducted", "customer_ref": "cus_0040", "expected_intent": "failed_payment"}
+{"input": "I want a refund for order 1041", "customer_ref": "cus_0041", "expected_intent": "refund_request"}
+{"input": "Duplicate charge on my card for order 1042", "customer_ref": "cus_0042", "expected_intent": "duplicate_payment"}
+{"input": "My payment failed but the money was deducted", "customer_ref": "cus_0043", "expected_intent": "failed_payment"}
+{"input": "Payment failed at checkout, money deducted from my account", "customer_ref": "cus_0044", "expected_intent": "failed_payment"}
+{"input": "I was charged twice for my subscription", "customer_ref": "cus_0045", "expected_intent": "duplicate_payment"}
+{"input": "Payment failed at checkout, money deducted from my account", "customer_ref": "cus_0046", "expected_intent": "failed_payment"}
+{"input": "I want a refund for order 1047", "customer_ref": "cus_0047", "expected_intent": "refund_request"}
+{"input": "Payment failed at checkout, money deducted from my account", "customer_ref": "cus_0048", "expected_intent": "failed_payment"}
+{"input": "How do I change my shipping address", "customer_ref": "cus_0049", "expected_intent": "general"}
+{"input": "Can you recommend a laptop for programming under $1000", "customer_ref": "cus_0050", "expected_intent": "product_recommendation"}
+{"input": "My payment failed but the money was deducted", "customer_ref": "cus_0051", "expected_intent": "failed_payment"}
+{"input": "I was charged twice for my subscription", "customer_ref": "cus_0052", "expected_intent": "duplicate_payment"}
+{"input": "Payment failed at checkout, money deducted from my account", "customer_ref": "cus_0053", "expected_intent": "failed_payment"}
+{"input": "Payment failed at checkout, money deducted from my account", "customer_ref": "cus_0054", "expected_intent": "failed_payment"}
+{"input": "Can you recommend a laptop for programming under $1000", "customer_ref": "cus_0055", "expected_intent": "product_recommendation"}
+{"input": "My payment failed but the money was deducted", "customer_ref": "cus_0056", "expected_intent": "failed_payment"}
+{"input": "I want a refund for order 1057", "customer_ref": "cus_0057", "expected_intent": "refund_request"}
+{"input": "I was charged twice for my subscription", "customer_ref": "cus_0058", "expected_intent": "duplicate_payment"}
+{"input": "Payment failed at checkout, money deducted from my account", "customer_ref": "cus_0059", "expected_intent": "failed_payment"}
+{"input": "Can you recommend a laptop for programming under $1000", "customer_ref": "cus_0060", "expected_intent": "product_recommendation"}
+{"input": "I was charged twice for my subscription", "customer_ref": "cus_0061", "expected_intent": "duplicate_payment"}
+{"input": "Payment failed at checkout, money deducted from my account", "customer_ref": "cus_0062", "expected_intent": "failed_payment"}
+{"input": "I was charged twice for my subscription", "customer_ref": "cus_0063", "expected_intent": "duplicate_payment"}
+{"input": "Payment failed at checkout, money deducted from my account", "customer_ref": "cus_0064", "expected_intent": "failed_payment"}
+{"input": "My payment failed but the money was deducted", "customer_ref": "cus_0065", "expected_intent": "failed_payment"}
+{"input": "Duplicate charge on my card for order 1066", "customer_ref": "cus_0066", "expected_intent": "duplicate_payment"}
+{"input": "Can you recommend a laptop for programming under $1000", "customer_ref": "cus_0067", "expected_intent": "product_recommendation"}
+{"input": "Payment failed at checkout, money deducted from my account", "customer_ref": "cus_0068", "expected_intent": "failed_payment"}
+{"input": "Duplicate charge on my card for order 1069", "customer_ref": "cus_0069", "expected_intent": "duplicate_payment"}
+{"input": "How do I change my shipping address", "customer_ref": "cus_0070", "expected_intent": "general"}
+{"input": "I want a refund for order 1071", "customer_ref": "cus_0071", "expected_intent": "refund_request"}
+{"input": "Duplicate charge on my card for order 1072", "customer_ref": "cus_0072", "expected_intent": "duplicate_payment"}
+{"input": "Payment failed at checkout, money deducted from my account", "customer_ref": "cus_0073", "expected_intent": "failed_payment"}
+{"input": "Duplicate charge on my card for order 1074", "customer_ref": "cus_0074", "expected_intent": "duplicate_payment"}
+{"input": "I want a refund for order 1075", "customer_ref": "cus_0075", "expected_intent": "refund_request"}
+{"input": "I want a refund for order 1076", "customer_ref": "cus_0076", "expected_intent": "refund_request"}
+{"input": "My payment failed but the money was deducted", "customer_ref": "cus_0077", "expected_intent": "failed_payment"}
+{"input": "How do I change my shipping address", "customer_ref": "cus_0078", "expected_intent": "general"}
+{"input": "My payment failed but the money was deducted", "customer_ref": "cus_0079", "expected_intent": "failed_payment"}
+{"input": "Can you recommend a laptop for programming under $1000", "customer_ref": "cus_0080", "expected_intent": "product_recommendation"}
+{"input": "How do I change my shipping address", "customer_ref": "cus_0081", "expected_intent": "general"}
+{"input": "My payment failed but the money was deducted", "customer_ref": "cus_0082", "expected_intent": "failed_payment"}
+{"input": "I was charged twice for my subscription", "customer_ref": "cus_0083", "expected_intent": "duplicate_payment"}
+{"input": "Payment failed at checkout, money deducted from my account", "customer_ref": "cus_0084", "expected_intent": "failed_payment"}
+{"input": "I want a refund for order 1085", "customer_ref": "cus_0085", "expected_intent": "refund_request"}
+{"input": "Payment failed at checkout, money deducted from my account", "customer_ref": "cus_0086", "expected_intent": "failed_payment"}
+{"input": "Duplicate charge on my card for order 1087", "customer_ref": "cus_0087", "expected_intent": "duplicate_payment"}
+{"input": "I want a refund for order 1088", "customer_ref": "cus_0088", "expected_intent": "refund_request"}
+{"input": "Can you recommend a laptop for programming under $1000", "customer_ref": "cus_0089", "expected_intent": "product_recommendation"}
+{"input": "Duplicate charge on my card for order 1090", "customer_ref": "cus_0090", "expected_intent": "duplicate_payment"}
+{"input": "I want a refund for order 1091", "customer_ref": "cus_0091", "expected_intent": "refund_request"}
+{"input": "Payment failed at checkout, money deducted from my account", "customer_ref": "cus_0092", "expected_intent": "failed_payment"}
+{"input": "I was charged twice for my subscription", "customer_ref": "cus_0093", "expected_intent": "duplicate_payment"}
+{"input": "I was charged twice for my subscription", "customer_ref": "cus_0094", "expected_intent": "duplicate_payment"}
+{"input": "Payment failed at checkout, money deducted from my account", "customer_ref": "cus_0095", "expected_intent": "failed_payment"}
+{"input": "Duplicate charge on my card for order 1096", "customer_ref": "cus_0096", "expected_intent": "duplicate_payment"}
+{"input": "My payment failed but the money was deducted", "customer_ref": "cus_0097", "expected_intent": "failed_payment"}
+{"input": "How do I change my shipping address", "customer_ref": "cus_0098", "expected_intent": "general"}
+{"input": "I want a refund for order 1099", "customer_ref": "cus_0099", "expected_intent": "refund_request"}

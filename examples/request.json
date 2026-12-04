@@ -1,0 +1,9 @@
+{
+  "workflow": "support_refund_request",
+  "customer_tier": "pro",
+  "customer_ref": "cus_0042",
+  "input": "I was charged twice for my subscription",
+  "business_goal": "resolve_without_human_escalation",
+  "max_cost_usd": 0.02,
+  "latency_budget_ms": 2500
+}
